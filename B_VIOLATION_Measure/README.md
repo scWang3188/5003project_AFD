@@ -55,7 +55,7 @@ The synthetic tables are not stored in this repository: the 15,000 tables take a
 ## Expected results
 
 - `B_VIOLATION_Sensitivity_RWD.ipynb`, check against the authors' implementation: the largest difference per measure is below 10⁻¹⁵.
-- `B_VIOLATION_Sensitivity_RWD.ipynb`, PR-AUC on the full RWD: ρ 41.1 %, g2 49.7 %, g3 66.9 % and g′3 90.1 %, the same values as VLDB J. Fig. 4.
+- `B_VIOLATION_Sensitivity_RWD.ipynb`, PR-AUC on the full RWD: ρ 41.1 %, g2 49.7 %, g3 66.9 % and g′3 90.1 %. The paper's Fig. 2a computes every value on the smaller RWD− subset, which we cannot rerun: its benchmark values are 41.7 %, 50.4 %, 67.4 % and 90.1 %, and relation by relation, 36 of our 40 values equal it at one decimal; the other four (ρ and g2 on R2 and R3) are lower.
 - `B_Report_Checks.ipynb`, section 2: the gaps between our data and the released data are of the same order as the gaps between seeds 42 and 43. Mean table size is the exception, because the table size is drawn only 50 times per benchmark.
 - `B_Report_Checks.ipynb`, section 3: our g2 gives a PR-AUC of 50.61 % on R2. With the authors' values for the tied candidates, the result depends on the library versions: 50.71 % with Python 3.9 and pandas 1.5.2, and 50.75 % with Python 3.12 and pandas 3.1.
 
@@ -76,7 +76,7 @@ The synthetic tables are not stored in this repository: the 15,000 tables take a
 ## Reproducibility
 
 - With seed 42, `B_SyntheticData_VIOLATION.ipynb` reproduces all 15,000 CSV files and `metadata.csv` byte for byte in our environment. The ZIP file can differ between runs, because it stores file times.
-- On the full RWD, 43 of our 44 PR-AUC values match VLDB J. Fig. 4 at one decimal. The exception, g2 on R2, comes from a floating-point tie; section 3 of `B_Report_Checks.ipynb` shows how it depends on the library versions.
+- On R2, the PR-AUC of g2 depends on how a floating-point tie is broken, which differs between our code and the authors' code; section 3 of `B_Report_Checks.ipynb` shows how it changes with the library versions.
 
 ## Data and licences
 
@@ -84,4 +84,4 @@ The synthetic tables are not stored in this repository: the 15,000 tables take a
 
 ## Reference
 
-M. Parciak, S. Weytjens, N. Hens, F. Neven, L. M. Peeters and S. Vansummeren. Measuring Approximate Functional Dependencies: A Comparative Study. ICDE 2024, pp. 3505–3518. doi:10.1109/ICDE60146.2024.00270. Extended version: *The VLDB Journal* 34:56 (2025), doi:10.1007/s00778-025-00931-x.
+M. Parciak, S. Weytjens, N. Hens, F. Neven, L. M. Peeters and S. Vansummeren. Measuring Approximate Functional Dependencies: A Comparative Study. ICDE 2024, pp. 3505–3518. doi:10.1109/ICDE60146.2024.00270.
