@@ -1,0 +1,3 @@
+table,rows,columns,ordered_pairs,no_overlap_pairs,testable_pairs,exact_pairs,evaluation_candidates,design_exact_fds,design_approximate_fds,negatives
+claims.csv,97231,13,156,0,156,14,142,2,2,140
+dblp10k.csv,10000,34,1122,308,814,204,610,75,2,608

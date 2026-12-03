@@ -1,0 +1,971 @@
+table,lhs,rhs,n_complete_rows,n_conflicting_lhs_values,is_exact_fd,is_design_fd,label
+claims.csv,Airline Name,AirportCode,64421,119,0,0,0
+claims.csv,Airline Name,AirportName,64421,119,0,0,0
+claims.csv,Airline Name,Claim Amount,65337,121,0,0,0
+claims.csv,Airline Name,Claim Number,66496,123,0,0,0
+claims.csv,Airline Name,Claim Site,66339,100,0,0,0
+claims.csv,Airline Name,Claim Type,62678,109,0,0,0
+claims.csv,Airline Name,Close Amount,63298,118,0,0,0
+claims.csv,Airline Name,Date Received,66413,123,0,0,0
+claims.csv,Airline Name,Disposition,61782,116,0,0,0
+claims.csv,Airline Name,Incident Date,66192,123,0,0,0
+claims.csv,Airline Name,Item,65406,121,0,0,0
+claims.csv,Airline Name,Status,66496,120,0,0,0
+claims.csv,AirportCode,Airline Name,64421,282,0,0,0
+claims.csv,AirportCode,AirportName,89207,0,1,1,0
+claims.csv,AirportCode,Claim Amount,87490,348,0,0,0
+claims.csv,AirportCode,Claim Number,89207,350,0,0,0
+claims.csv,AirportCode,Claim Site,88943,296,0,0,0
+claims.csv,AirportCode,Claim Type,83679,319,0,0,0
+claims.csv,AirportCode,Close Amount,84845,338,0,0,0
+claims.csv,AirportCode,Date Received,89095,350,0,0,0
+claims.csv,AirportCode,Disposition,82931,333,0,0,0
+claims.csv,AirportCode,Incident Date,88540,350,0,0,0
+claims.csv,AirportCode,Item,87798,345,0,0,0
+claims.csv,AirportCode,Status,89207,336,0,0,0
+claims.csv,AirportName,Airline Name,64421,282,0,0,0
+claims.csv,AirportName,AirportCode,89207,0,1,1,0
+claims.csv,AirportName,Claim Amount,87490,348,0,0,0
+claims.csv,AirportName,Claim Number,89207,350,0,0,0
+claims.csv,AirportName,Claim Site,88943,296,0,0,0
+claims.csv,AirportName,Claim Type,83679,319,0,0,0
+claims.csv,AirportName,Close Amount,84845,338,0,0,0
+claims.csv,AirportName,Date Received,89095,350,0,0,0
+claims.csv,AirportName,Disposition,82931,333,0,0,0
+claims.csv,AirportName,Incident Date,88540,350,0,0,0
+claims.csv,AirportName,Item,87798,345,0,0,0
+claims.csv,AirportName,Status,89207,336,0,0,0
+claims.csv,Claim Amount,Airline Name,65337,4739,0,0,0
+claims.csv,Claim Amount,AirportCode,87490,6191,0,0,0
+claims.csv,Claim Amount,AirportName,87490,6191,0,0,0
+claims.csv,Claim Amount,Claim Number,93945,6737,0,0,0
+claims.csv,Claim Amount,Claim Site,93628,2883,0,0,0
+claims.csv,Claim Amount,Claim Type,87924,4008,0,0,0
+claims.csv,Claim Amount,Close Amount,88165,4896,0,0,0
+claims.csv,Claim Amount,Date Received,93825,6663,0,0,0
+claims.csv,Claim Amount,Disposition,86338,4444,0,0,0
+claims.csv,Claim Amount,Incident Date,93299,6523,0,0,0
+claims.csv,Claim Amount,Item,92563,5686,0,0,0
+claims.csv,Claim Amount,Status,93945,5109,0,0,0
+claims.csv,Claim Number,Airline Name,66496,0,1,0,0
+claims.csv,Claim Number,AirportCode,89207,0,1,0,0
+claims.csv,Claim Number,AirportName,89207,0,1,0,0
+claims.csv,Claim Number,Claim Amount,93945,0,1,0,0
+claims.csv,Claim Number,Claim Site,96688,0,1,0,0
+claims.csv,Claim Number,Claim Type,89593,0,1,0,0
+claims.csv,Claim Number,Close Amount,89373,0,1,0,0
+claims.csv,Claim Number,Date Received,96973,0,1,0,0
+claims.csv,Claim Number,Disposition,87097,0,1,0,0
+claims.csv,Claim Number,Incident Date,95150,0,1,0,0
+claims.csv,Claim Number,Item,95558,0,1,0,0
+claims.csv,Claim Number,Status,97231,0,1,0,0
+claims.csv,Claim Site,Airline Name,66339,4,0,0,0
+claims.csv,Claim Site,AirportCode,88943,4,0,0,0
+claims.csv,Claim Site,AirportName,88943,4,0,0,0
+claims.csv,Claim Site,Claim Amount,93628,4,0,0,0
+claims.csv,Claim Site,Claim Number,96688,4,0,0,0
+claims.csv,Claim Site,Claim Type,89368,4,0,0,0
+claims.csv,Claim Site,Close Amount,89062,4,0,0,0
+claims.csv,Claim Site,Date Received,96545,4,0,0,0
+claims.csv,Claim Site,Disposition,86899,4,0,0,0
+claims.csv,Claim Site,Incident Date,94773,4,0,0,0
+claims.csv,Claim Site,Item,95269,4,0,0,0
+claims.csv,Claim Site,Status,96688,4,0,0,0
+claims.csv,Claim Type,Airline Name,62678,6,0,0,0
+claims.csv,Claim Type,AirportCode,83679,6,0,0,0
+claims.csv,Claim Type,AirportName,83679,6,0,0,0
+claims.csv,Claim Type,Claim Amount,87924,6,0,0,0
+claims.csv,Claim Type,Claim Number,89593,6,0,0,0
+claims.csv,Claim Type,Claim Site,89368,6,0,0,0
+claims.csv,Claim Type,Close Amount,83337,6,0,0,0
+claims.csv,Claim Type,Date Received,89469,6,0,0,0
+claims.csv,Claim Type,Disposition,81382,6,0,0,0
+claims.csv,Claim Type,Incident Date,88982,6,0,0,0
+claims.csv,Claim Type,Item,88276,6,0,0,0
+claims.csv,Claim Type,Status,89593,6,0,0,0
+claims.csv,Close Amount,Airline Name,63298,2812,0,0,0
+claims.csv,Close Amount,AirportCode,84845,3837,0,0,0
+claims.csv,Close Amount,AirportName,84845,3837,0,0,0
+claims.csv,Close Amount,Claim Amount,88165,2843,0,0,0
+claims.csv,Close Amount,Claim Number,89373,4047,0,0,0
+claims.csv,Close Amount,Claim Site,89062,1713,0,0,0
+claims.csv,Close Amount,Claim Type,83337,2490,0,0,0
+claims.csv,Close Amount,Date Received,89175,4034,0,0,0
+claims.csv,Close Amount,Disposition,85652,2317,0,0,0
+claims.csv,Close Amount,Incident Date,88384,4012,0,0,0
+claims.csv,Close Amount,Item,87981,3460,0,0,0
+claims.csv,Close Amount,Status,89373,2322,0,0,0
+claims.csv,Date Received,Airline Name,66413,1036,0,0,0
+claims.csv,Date Received,AirportCode,89095,1089,0,0,0
+claims.csv,Date Received,AirportName,89095,1089,0,0,0
+claims.csv,Date Received,Claim Amount,93825,1093,0,0,0
+claims.csv,Date Received,Claim Number,96973,1105,0,0,0
+claims.csv,Date Received,Claim Site,96545,1018,0,0,0
+claims.csv,Date Received,Claim Type,89469,1030,0,0,0
+claims.csv,Date Received,Close Amount,89175,1063,0,0,0
+claims.csv,Date Received,Disposition,86978,1047,0,0,0
+claims.csv,Date Received,Incident Date,95011,1094,0,0,0
+claims.csv,Date Received,Item,95414,1087,0,0,0
+claims.csv,Date Received,Status,96973,1080,0,0,0
+claims.csv,Disposition,Airline Name,61782,3,0,0,0
+claims.csv,Disposition,AirportCode,82931,3,0,0,0
+claims.csv,Disposition,AirportName,82931,3,0,0,0
+claims.csv,Disposition,Claim Amount,86338,3,0,0,0
+claims.csv,Disposition,Claim Number,87097,3,0,0,0
+claims.csv,Disposition,Claim Site,86899,3,0,0,0
+claims.csv,Disposition,Claim Type,81382,3,0,0,0
+claims.csv,Disposition,Close Amount,85652,3,0,0,0
+claims.csv,Disposition,Date Received,86978,3,0,0,0
+claims.csv,Disposition,Incident Date,86326,3,0,0,0
+claims.csv,Disposition,Item,85956,3,0,0,0
+claims.csv,Disposition,Status,87097,3,0,1,1
+claims.csv,Incident Date,Airline Name,66192,1607,0,0,0
+claims.csv,Incident Date,AirportCode,88540,1627,0,0,0
+claims.csv,Incident Date,AirportName,88540,1627,0,0,0
+claims.csv,Incident Date,Claim Amount,93299,1643,0,0,0
+claims.csv,Incident Date,Claim Number,95150,1648,0,0,0
+claims.csv,Incident Date,Claim Site,94773,1614,0,0,0
+claims.csv,Incident Date,Claim Type,88982,1604,0,0,0
+claims.csv,Incident Date,Close Amount,88384,1618,0,0,0
+claims.csv,Incident Date,Date Received,95011,1644,0,0,0
+claims.csv,Incident Date,Disposition,86326,1614,0,0,0
+claims.csv,Incident Date,Item,93646,1633,0,0,0
+claims.csv,Incident Date,Status,95150,1642,0,0,0
+claims.csv,Item,Airline Name,65406,335,0,0,0
+claims.csv,Item,AirportCode,87798,360,0,0,0
+claims.csv,Item,AirportName,87798,360,0,0,0
+claims.csv,Item,Claim Amount,92563,361,0,0,0
+claims.csv,Item,Claim Number,95558,365,0,0,0
+claims.csv,Item,Claim Site,95269,128,0,0,0
+claims.csv,Item,Claim Type,88276,177,0,0,0
+claims.csv,Item,Close Amount,87981,283,0,0,0
+claims.csv,Item,Date Received,95414,360,0,0,0
+claims.csv,Item,Disposition,85956,269,0,0,0
+claims.csv,Item,Incident Date,93646,365,0,0,0
+claims.csv,Item,Status,95558,291,0,0,0
+claims.csv,Status,Airline Name,66496,8,0,0,0
+claims.csv,Status,AirportCode,89207,8,0,0,0
+claims.csv,Status,AirportName,89207,8,0,0,0
+claims.csv,Status,Claim Amount,93945,8,0,0,0
+claims.csv,Status,Claim Number,97231,9,0,0,0
+claims.csv,Status,Claim Site,96688,8,0,0,0
+claims.csv,Status,Claim Type,89593,8,0,0,0
+claims.csv,Status,Close Amount,89373,4,0,0,0
+claims.csv,Status,Date Received,96973,8,0,0,0
+claims.csv,Status,Disposition,87097,4,0,1,1
+claims.csv,Status,Incident Date,95150,9,0,0,0
+claims.csv,Status,Item,95558,8,0,0,0
+dblp10k.csv,author1,author2,10000,590,0,0,0
+dblp10k.csv,author1,key1,10000,1200,0,0,0
+dblp10k.csv,author1,key2,10000,1267,0,0,0
+dblp10k.csv,author1,p1author,10000,1115,0,0,0
+dblp10k.csv,author1,p1booktitle,6399,692,0,0,0
+dblp10k.csv,author1,p1booktitlefull,2867,276,0,0,0
+dblp10k.csv,author1,p1id,10000,1200,0,0,0
+dblp10k.csv,author1,p1journal,3598,343,0,0,0
+dblp10k.csv,author1,p1journalfull,143,4,0,0,0
+dblp10k.csv,author1,p1key,10000,1200,0,0,0
+dblp10k.csv,author1,p1publisher,16,1,0,0,0
+dblp10k.csv,author1,p1series,2,0,1,0,0
+dblp10k.csv,author1,p1title,10000,1199,0,0,0
+dblp10k.csv,author1,p1type,10000,596,0,0,0
+dblp10k.csv,author1,p1year,10000,1068,0,0,0
+dblp10k.csv,author1,p2author,10000,1231,0,0,0
+dblp10k.csv,author1,p2booktitle,6507,698,0,0,0
+dblp10k.csv,author1,p2booktitlefull,2939,256,0,0,0
+dblp10k.csv,author1,p2id,10000,1267,0,0,0
+dblp10k.csv,author1,p2journal,3491,324,0,0,0
+dblp10k.csv,author1,p2journalfull,173,4,0,0,0
+dblp10k.csv,author1,p2key,10000,1267,0,0,0
+dblp10k.csv,author1,p2publisher,7,1,0,0,0
+dblp10k.csv,author1,p2series,3,0,1,0,0
+dblp10k.csv,author1,p2title,10000,1267,0,0,0
+dblp10k.csv,author1,p2type,10000,677,0,0,0
+dblp10k.csv,author1,p2year,10000,1193,0,0,0
+dblp10k.csv,author1,sameentity,10000,590,0,0,0
+dblp10k.csv,author1,samename,10000,590,0,0,0
+dblp10k.csv,author2,author1,10000,572,0,0,0
+dblp10k.csv,author2,key1,10000,1295,0,0,0
+dblp10k.csv,author2,key2,10000,1130,0,0,0
+dblp10k.csv,author2,p1author,10000,1268,0,0,0
+dblp10k.csv,author2,p1booktitle,6399,706,0,0,0
+dblp10k.csv,author2,p1booktitlefull,2867,283,0,0,0
+dblp10k.csv,author2,p1id,10000,1295,0,0,0
+dblp10k.csv,author2,p1journal,3598,349,0,0,0
+dblp10k.csv,author2,p1journalfull,143,3,0,0,0
+dblp10k.csv,author2,p1key,10000,1295,0,0,0
+dblp10k.csv,author2,p1publisher,16,1,0,0,0
+dblp10k.csv,author2,p1series,2,0,1,0,0
+dblp10k.csv,author2,p1title,10000,1294,0,0,0
+dblp10k.csv,author2,p1type,10000,740,0,0,0
+dblp10k.csv,author2,p1year,10000,1194,0,0,0
+dblp10k.csv,author2,p2author,10000,1042,0,0,0
+dblp10k.csv,author2,p2booktitle,6507,648,0,0,0
+dblp10k.csv,author2,p2booktitlefull,2939,252,0,0,0
+dblp10k.csv,author2,p2id,10000,1130,0,0,0
+dblp10k.csv,author2,p2journal,3491,292,0,0,0
+dblp10k.csv,author2,p2journalfull,173,4,0,0,0
+dblp10k.csv,author2,p2key,10000,1130,0,0,0
+dblp10k.csv,author2,p2publisher,7,1,0,0,0
+dblp10k.csv,author2,p2series,3,0,1,0,0
+dblp10k.csv,author2,p2title,10000,1128,0,0,0
+dblp10k.csv,author2,p2type,10000,550,0,0,0
+dblp10k.csv,author2,p2year,10000,1020,0,0,0
+dblp10k.csv,author2,sameentity,10000,572,0,0,0
+dblp10k.csv,author2,samename,10000,572,0,0,0
+dblp10k.csv,key1,author1,10000,30,0,0,0
+dblp10k.csv,key1,author2,10000,145,0,0,0
+dblp10k.csv,key1,key2,10000,738,0,0,0
+dblp10k.csv,key1,p1author,10000,0,1,1,0
+dblp10k.csv,key1,p1booktitle,6399,0,1,1,0
+dblp10k.csv,key1,p1booktitlefull,2867,0,1,1,0
+dblp10k.csv,key1,p1id,10000,0,1,1,0
+dblp10k.csv,key1,p1journal,3598,0,1,1,0
+dblp10k.csv,key1,p1journalfull,143,0,1,1,0
+dblp10k.csv,key1,p1key,10000,0,1,1,0
+dblp10k.csv,key1,p1publisher,16,0,1,1,0
+dblp10k.csv,key1,p1series,2,0,1,0,0
+dblp10k.csv,key1,p1title,10000,0,1,1,0
+dblp10k.csv,key1,p1type,10000,0,1,1,0
+dblp10k.csv,key1,p1year,10000,0,1,1,0
+dblp10k.csv,key1,p2author,10000,708,0,0,0
+dblp10k.csv,key1,p2booktitle,6507,401,0,0,0
+dblp10k.csv,key1,p2booktitlefull,2939,136,0,0,0
+dblp10k.csv,key1,p2id,10000,738,0,0,0
+dblp10k.csv,key1,p2journal,3491,113,0,0,0
+dblp10k.csv,key1,p2journalfull,173,2,0,0,0
+dblp10k.csv,key1,p2key,10000,738,0,0,0
+dblp10k.csv,key1,p2publisher,7,0,1,0,0
+dblp10k.csv,key1,p2series,3,0,1,0,0
+dblp10k.csv,key1,p2title,10000,738,0,0,0
+dblp10k.csv,key1,p2type,10000,337,0,0,0
+dblp10k.csv,key1,p2year,10000,675,0,0,0
+dblp10k.csv,key1,sameentity,10000,130,0,0,0
+dblp10k.csv,key1,samename,10000,133,0,0,0
+dblp10k.csv,key2,author1,10000,139,0,0,0
+dblp10k.csv,key2,author2,10000,23,0,0,0
+dblp10k.csv,key2,key1,10000,917,0,0,0
+dblp10k.csv,key2,p1author,10000,886,0,0,0
+dblp10k.csv,key2,p1booktitle,6399,457,0,0,0
+dblp10k.csv,key2,p1booktitlefull,2867,137,0,0,0
+dblp10k.csv,key2,p1id,10000,917,0,0,0
+dblp10k.csv,key2,p1journal,3598,160,0,0,0
+dblp10k.csv,key2,p1journalfull,143,0,1,0,0
+dblp10k.csv,key2,p1key,10000,917,0,0,0
+dblp10k.csv,key2,p1publisher,16,0,1,0,0
+dblp10k.csv,key2,p1series,2,0,1,0,0
+dblp10k.csv,key2,p1title,10000,917,0,0,0
+dblp10k.csv,key2,p1type,10000,442,0,0,0
+dblp10k.csv,key2,p1year,10000,831,0,0,0
+dblp10k.csv,key2,p2author,10000,0,1,1,0
+dblp10k.csv,key2,p2booktitle,6507,0,1,1,0
+dblp10k.csv,key2,p2booktitlefull,2939,0,1,1,0
+dblp10k.csv,key2,p2id,10000,0,1,1,0
+dblp10k.csv,key2,p2journal,3491,0,1,1,0
+dblp10k.csv,key2,p2journalfull,173,0,1,1,0
+dblp10k.csv,key2,p2key,10000,0,1,1,0
+dblp10k.csv,key2,p2publisher,7,0,1,0,0
+dblp10k.csv,key2,p2series,3,0,1,0,0
+dblp10k.csv,key2,p2title,10000,0,1,1,0
+dblp10k.csv,key2,p2type,10000,0,1,1,0
+dblp10k.csv,key2,p2year,10000,0,1,1,0
+dblp10k.csv,key2,sameentity,10000,128,0,0,0
+dblp10k.csv,key2,samename,10000,123,0,0,0
+dblp10k.csv,p1author,author1,10000,33,0,0,0
+dblp10k.csv,p1author,author2,10000,206,0,0,0
+dblp10k.csv,p1author,key1,10000,294,0,0,0
+dblp10k.csv,p1author,key2,10000,898,0,0,0
+dblp10k.csv,p1author,p1booktitle,6399,122,0,0,0
+dblp10k.csv,p1author,p1booktitlefull,2867,41,0,0,0
+dblp10k.csv,p1author,p1id,10000,294,0,0,0
+dblp10k.csv,p1author,p1journal,3598,53,0,0,0
+dblp10k.csv,p1author,p1journalfull,143,0,1,0,0
+dblp10k.csv,p1author,p1key,10000,294,0,0,0
+dblp10k.csv,p1author,p1publisher,16,1,0,0,0
+dblp10k.csv,p1author,p1series,2,0,1,0,0
+dblp10k.csv,p1author,p1title,10000,289,0,0,0
+dblp10k.csv,p1author,p1type,10000,126,0,0,0
+dblp10k.csv,p1author,p1year,10000,224,0,0,0
+dblp10k.csv,p1author,p2author,10000,856,0,0,0
+dblp10k.csv,p1author,p2booktitle,6507,473,0,0,0
+dblp10k.csv,p1author,p2booktitlefull,2939,162,0,0,0
+dblp10k.csv,p1author,p2id,10000,898,0,0,0
+dblp10k.csv,p1author,p2journal,3491,148,0,0,0
+dblp10k.csv,p1author,p2journalfull,173,1,0,0,0
+dblp10k.csv,p1author,p2key,10000,898,0,0,0
+dblp10k.csv,p1author,p2publisher,7,0,1,0,0
+dblp10k.csv,p1author,p2series,3,0,1,0,0
+dblp10k.csv,p1author,p2title,10000,898,0,0,0
+dblp10k.csv,p1author,p2type,10000,419,0,0,0
+dblp10k.csv,p1author,p2year,10000,824,0,0,0
+dblp10k.csv,p1author,sameentity,10000,189,0,0,0
+dblp10k.csv,p1author,samename,10000,193,0,0,0
+dblp10k.csv,p1booktitle,author1,6399,995,0,0,0
+dblp10k.csv,p1booktitle,author2,6399,1008,0,0,0
+dblp10k.csv,p1booktitle,key1,6399,1011,0,0,0
+dblp10k.csv,p1booktitle,key2,6399,1068,0,0,0
+dblp10k.csv,p1booktitle,p1author,6399,1010,0,0,0
+dblp10k.csv,p1booktitle,p1booktitlefull,2867,0,1,1,0
+dblp10k.csv,p1booktitle,p1id,6399,1011,0,0,0
+dblp10k.csv,p1booktitle,p1key,6399,1011,0,0,0
+dblp10k.csv,p1booktitle,p1publisher,1,0,1,1,0
+dblp10k.csv,p1booktitle,p1series,1,0,1,0,0
+dblp10k.csv,p1booktitle,p1title,6399,1011,0,0,0
+dblp10k.csv,p1booktitle,p1type,6399,0,1,0,0
+dblp10k.csv,p1booktitle,p1year,6399,800,0,0,0
+dblp10k.csv,p1booktitle,p2author,6399,1067,0,0,0
+dblp10k.csv,p1booktitle,p2booktitle,4470,818,0,0,0
+dblp10k.csv,p1booktitle,p2booktitlefull,2002,411,0,0,0
+dblp10k.csv,p1booktitle,p2id,6399,1068,0,0,0
+dblp10k.csv,p1booktitle,p2journal,1928,378,0,0,0
+dblp10k.csv,p1booktitle,p2journalfull,110,8,0,0,0
+dblp10k.csv,p1booktitle,p2key,6399,1068,0,0,0
+dblp10k.csv,p1booktitle,p2publisher,3,0,1,0,0
+dblp10k.csv,p1booktitle,p2series,2,0,1,0,0
+dblp10k.csv,p1booktitle,p2title,6399,1068,0,0,0
+dblp10k.csv,p1booktitle,p2type,6399,712,0,0,0
+dblp10k.csv,p1booktitle,p2year,6399,1033,0,0,0
+dblp10k.csv,p1booktitle,sameentity,6399,735,0,0,0
+dblp10k.csv,p1booktitle,samename,6399,729,0,0,0
+dblp10k.csv,p1booktitlefull,author1,2867,422,0,0,0
+dblp10k.csv,p1booktitlefull,author2,2867,427,0,0,0
+dblp10k.csv,p1booktitlefull,key1,2867,428,0,0,0
+dblp10k.csv,p1booktitlefull,key2,2867,445,0,0,0
+dblp10k.csv,p1booktitlefull,p1author,2867,428,0,0,0
+dblp10k.csv,p1booktitlefull,p1booktitle,2867,3,0,1,1
+dblp10k.csv,p1booktitlefull,p1id,2867,428,0,0,0
+dblp10k.csv,p1booktitlefull,p1key,2867,428,0,0,0
+dblp10k.csv,p1booktitlefull,p1title,2867,428,0,0,0
+dblp10k.csv,p1booktitlefull,p1type,2867,0,1,0,0
+dblp10k.csv,p1booktitlefull,p1year,2867,393,0,0,0
+dblp10k.csv,p1booktitlefull,p2author,2867,445,0,0,0
+dblp10k.csv,p1booktitlefull,p2booktitle,2015,352,0,0,0
+dblp10k.csv,p1booktitlefull,p2booktitlefull,1027,218,0,0,0
+dblp10k.csv,p1booktitlefull,p2id,2867,445,0,0,0
+dblp10k.csv,p1booktitlefull,p2journal,852,190,0,0,0
+dblp10k.csv,p1booktitlefull,p2journalfull,49,4,0,0,0
+dblp10k.csv,p1booktitlefull,p2key,2867,445,0,0,0
+dblp10k.csv,p1booktitlefull,p2publisher,2,0,1,0,0
+dblp10k.csv,p1booktitlefull,p2series,1,0,1,0,0
+dblp10k.csv,p1booktitlefull,p2title,2867,445,0,0,0
+dblp10k.csv,p1booktitlefull,p2type,2867,326,0,0,0
+dblp10k.csv,p1booktitlefull,p2year,2867,435,0,0,0
+dblp10k.csv,p1booktitlefull,sameentity,2867,331,0,0,0
+dblp10k.csv,p1booktitlefull,samename,2867,341,0,0,0
+dblp10k.csv,p1id,author1,10000,30,0,0,0
+dblp10k.csv,p1id,author2,10000,145,0,0,0
+dblp10k.csv,p1id,key1,10000,0,1,1,0
+dblp10k.csv,p1id,key2,10000,738,0,0,0
+dblp10k.csv,p1id,p1author,10000,0,1,1,0
+dblp10k.csv,p1id,p1booktitle,6399,0,1,1,0
+dblp10k.csv,p1id,p1booktitlefull,2867,0,1,1,0
+dblp10k.csv,p1id,p1journal,3598,0,1,1,0
+dblp10k.csv,p1id,p1journalfull,143,0,1,1,0
+dblp10k.csv,p1id,p1key,10000,0,1,1,0
+dblp10k.csv,p1id,p1publisher,16,0,1,1,0
+dblp10k.csv,p1id,p1series,2,0,1,0,0
+dblp10k.csv,p1id,p1title,10000,0,1,1,0
+dblp10k.csv,p1id,p1type,10000,0,1,1,0
+dblp10k.csv,p1id,p1year,10000,0,1,1,0
+dblp10k.csv,p1id,p2author,10000,708,0,0,0
+dblp10k.csv,p1id,p2booktitle,6507,401,0,0,0
+dblp10k.csv,p1id,p2booktitlefull,2939,136,0,0,0
+dblp10k.csv,p1id,p2id,10000,738,0,0,0
+dblp10k.csv,p1id,p2journal,3491,113,0,0,0
+dblp10k.csv,p1id,p2journalfull,173,2,0,0,0
+dblp10k.csv,p1id,p2key,10000,738,0,0,0
+dblp10k.csv,p1id,p2publisher,7,0,1,0,0
+dblp10k.csv,p1id,p2series,3,0,1,0,0
+dblp10k.csv,p1id,p2title,10000,738,0,0,0
+dblp10k.csv,p1id,p2type,10000,337,0,0,0
+dblp10k.csv,p1id,p2year,10000,675,0,0,0
+dblp10k.csv,p1id,sameentity,10000,130,0,0,0
+dblp10k.csv,p1id,samename,10000,133,0,0,0
+dblp10k.csv,p1journal,author1,3598,424,0,0,0
+dblp10k.csv,p1journal,author2,3598,427,0,0,0
+dblp10k.csv,p1journal,key1,3598,429,0,0,0
+dblp10k.csv,p1journal,key2,3598,440,0,0,0
+dblp10k.csv,p1journal,p1author,3598,427,0,0,0
+dblp10k.csv,p1journal,p1id,3598,429,0,0,0
+dblp10k.csv,p1journal,p1journalfull,143,0,1,1,0
+dblp10k.csv,p1journal,p1key,3598,429,0,0,0
+dblp10k.csv,p1journal,p1publisher,13,0,1,1,0
+dblp10k.csv,p1journal,p1title,3598,429,0,0,0
+dblp10k.csv,p1journal,p1type,3598,0,1,0,0
+dblp10k.csv,p1journal,p1year,3598,395,0,0,0
+dblp10k.csv,p1journal,p2author,3598,439,0,0,0
+dblp10k.csv,p1journal,p2booktitle,2034,316,0,0,0
+dblp10k.csv,p1journal,p2booktitlefull,935,161,0,0,0
+dblp10k.csv,p1journal,p2id,3598,440,0,0,0
+dblp10k.csv,p1journal,p2journal,1563,255,0,0,0
+dblp10k.csv,p1journal,p2journalfull,63,4,0,0,0
+dblp10k.csv,p1journal,p2key,3598,440,0,0,0
+dblp10k.csv,p1journal,p2publisher,4,0,1,0,0
+dblp10k.csv,p1journal,p2series,1,0,1,0,0
+dblp10k.csv,p1journal,p2title,3598,440,0,0,0
+dblp10k.csv,p1journal,p2type,3598,349,0,0,0
+dblp10k.csv,p1journal,p2year,3598,429,0,0,0
+dblp10k.csv,p1journal,sameentity,3598,339,0,0,0
+dblp10k.csv,p1journal,samename,3598,342,0,0,0
+dblp10k.csv,p1journalfull,author1,143,24,0,0,0
+dblp10k.csv,p1journalfull,author2,143,25,0,0,0
+dblp10k.csv,p1journalfull,key1,143,25,0,0,0
+dblp10k.csv,p1journalfull,key2,143,28,0,0,0
+dblp10k.csv,p1journalfull,p1author,143,24,0,0,0
+dblp10k.csv,p1journalfull,p1id,143,25,0,0,0
+dblp10k.csv,p1journalfull,p1journal,143,0,1,1,0
+dblp10k.csv,p1journalfull,p1key,143,25,0,0,0
+dblp10k.csv,p1journalfull,p1title,143,25,0,0,0
+dblp10k.csv,p1journalfull,p1type,143,0,1,0,0
+dblp10k.csv,p1journalfull,p1year,143,22,0,0,0
+dblp10k.csv,p1journalfull,p2author,143,28,0,0,0
+dblp10k.csv,p1journalfull,p2booktitle,88,18,0,0,0
+dblp10k.csv,p1journalfull,p2booktitlefull,37,6,0,0,0
+dblp10k.csv,p1journalfull,p2id,143,28,0,0,0
+dblp10k.csv,p1journalfull,p2journal,55,10,0,0,0
+dblp10k.csv,p1journalfull,p2journalfull,9,0,1,0,0
+dblp10k.csv,p1journalfull,p2key,143,28,0,0,0
+dblp10k.csv,p1journalfull,p2title,143,28,0,0,0
+dblp10k.csv,p1journalfull,p2type,143,19,0,0,0
+dblp10k.csv,p1journalfull,p2year,143,28,0,0,0
+dblp10k.csv,p1journalfull,sameentity,143,19,0,0,0
+dblp10k.csv,p1journalfull,samename,143,20,0,0,0
+dblp10k.csv,p1key,author1,10000,30,0,0,0
+dblp10k.csv,p1key,author2,10000,145,0,0,0
+dblp10k.csv,p1key,key1,10000,0,1,1,0
+dblp10k.csv,p1key,key2,10000,738,0,0,0
+dblp10k.csv,p1key,p1author,10000,0,1,1,0
+dblp10k.csv,p1key,p1booktitle,6399,0,1,1,0
+dblp10k.csv,p1key,p1booktitlefull,2867,0,1,1,0
+dblp10k.csv,p1key,p1id,10000,0,1,1,0
+dblp10k.csv,p1key,p1journal,3598,0,1,1,0
+dblp10k.csv,p1key,p1journalfull,143,0,1,1,0
+dblp10k.csv,p1key,p1publisher,16,0,1,1,0
+dblp10k.csv,p1key,p1series,2,0,1,0,0
+dblp10k.csv,p1key,p1title,10000,0,1,1,0
+dblp10k.csv,p1key,p1type,10000,0,1,1,0
+dblp10k.csv,p1key,p1year,10000,0,1,1,0
+dblp10k.csv,p1key,p2author,10000,708,0,0,0
+dblp10k.csv,p1key,p2booktitle,6507,401,0,0,0
+dblp10k.csv,p1key,p2booktitlefull,2939,136,0,0,0
+dblp10k.csv,p1key,p2id,10000,738,0,0,0
+dblp10k.csv,p1key,p2journal,3491,113,0,0,0
+dblp10k.csv,p1key,p2journalfull,173,2,0,0,0
+dblp10k.csv,p1key,p2key,10000,738,0,0,0
+dblp10k.csv,p1key,p2publisher,7,0,1,0,0
+dblp10k.csv,p1key,p2series,3,0,1,0,0
+dblp10k.csv,p1key,p2title,10000,738,0,0,0
+dblp10k.csv,p1key,p2type,10000,337,0,0,0
+dblp10k.csv,p1key,p2year,10000,675,0,0,0
+dblp10k.csv,p1key,sameentity,10000,130,0,0,0
+dblp10k.csv,p1key,samename,10000,133,0,0,0
+dblp10k.csv,p1publisher,author1,16,2,0,0,0
+dblp10k.csv,p1publisher,author2,16,2,0,0,0
+dblp10k.csv,p1publisher,key1,16,2,0,0,0
+dblp10k.csv,p1publisher,key2,16,2,0,0,0
+dblp10k.csv,p1publisher,p1author,16,2,0,0,0
+dblp10k.csv,p1publisher,p1booktitle,1,0,1,0,0
+dblp10k.csv,p1publisher,p1id,16,2,0,0,0
+dblp10k.csv,p1publisher,p1journal,13,1,0,0,0
+dblp10k.csv,p1publisher,p1key,16,2,0,0,0
+dblp10k.csv,p1publisher,p1series,2,0,1,0,0
+dblp10k.csv,p1publisher,p1title,16,2,0,0,0
+dblp10k.csv,p1publisher,p1type,16,0,1,0,0
+dblp10k.csv,p1publisher,p1year,16,1,0,0,0
+dblp10k.csv,p1publisher,p2author,16,2,0,0,0
+dblp10k.csv,p1publisher,p2booktitle,12,2,0,0,0
+dblp10k.csv,p1publisher,p2booktitlefull,6,1,0,0,0
+dblp10k.csv,p1publisher,p2id,16,2,0,0,0
+dblp10k.csv,p1publisher,p2journal,4,1,0,0,0
+dblp10k.csv,p1publisher,p2key,16,2,0,0,0
+dblp10k.csv,p1publisher,p2title,16,2,0,0,0
+dblp10k.csv,p1publisher,p2type,16,2,0,0,0
+dblp10k.csv,p1publisher,p2year,16,2,0,0,0
+dblp10k.csv,p1publisher,sameentity,16,2,0,0,0
+dblp10k.csv,p1publisher,samename,16,0,1,0,0
+dblp10k.csv,p1series,author1,2,0,1,0,0
+dblp10k.csv,p1series,author2,2,0,1,0,0
+dblp10k.csv,p1series,key1,2,0,1,0,0
+dblp10k.csv,p1series,key2,2,0,1,0,0
+dblp10k.csv,p1series,p1author,2,0,1,0,0
+dblp10k.csv,p1series,p1booktitle,1,0,1,0,0
+dblp10k.csv,p1series,p1id,2,0,1,0,0
+dblp10k.csv,p1series,p1key,2,0,1,0,0
+dblp10k.csv,p1series,p1publisher,2,0,1,0,0
+dblp10k.csv,p1series,p1title,2,0,1,0,0
+dblp10k.csv,p1series,p1type,2,0,1,0,0
+dblp10k.csv,p1series,p1year,2,0,1,0,0
+dblp10k.csv,p1series,p2author,2,0,1,0,0
+dblp10k.csv,p1series,p2booktitle,2,0,1,0,0
+dblp10k.csv,p1series,p2id,2,0,1,0,0
+dblp10k.csv,p1series,p2key,2,0,1,0,0
+dblp10k.csv,p1series,p2title,2,0,1,0,0
+dblp10k.csv,p1series,p2type,2,0,1,0,0
+dblp10k.csv,p1series,p2year,2,0,1,0,0
+dblp10k.csv,p1series,sameentity,2,0,1,0,0
+dblp10k.csv,p1series,samename,2,0,1,0,0
+dblp10k.csv,p1title,author1,10000,32,0,0,0
+dblp10k.csv,p1title,author2,10000,147,0,0,0
+dblp10k.csv,p1title,key1,10000,12,0,0,0
+dblp10k.csv,p1title,key2,10000,743,0,0,0
+dblp10k.csv,p1title,p1author,10000,2,0,0,0
+dblp10k.csv,p1title,p1booktitle,6399,0,1,0,0
+dblp10k.csv,p1title,p1booktitlefull,2867,0,1,0,0
+dblp10k.csv,p1title,p1id,10000,12,0,0,0
+dblp10k.csv,p1title,p1journal,3598,2,0,0,0
+dblp10k.csv,p1title,p1journalfull,143,0,1,0,0
+dblp10k.csv,p1title,p1key,10000,12,0,0,0
+dblp10k.csv,p1title,p1publisher,16,0,1,1,0
+dblp10k.csv,p1title,p1series,2,0,1,0,0
+dblp10k.csv,p1title,p1type,10000,9,0,0,0
+dblp10k.csv,p1title,p1year,10000,12,0,0,0
+dblp10k.csv,p1title,p2author,10000,713,0,0,0
+dblp10k.csv,p1title,p2booktitle,6507,405,0,0,0
+dblp10k.csv,p1title,p2booktitlefull,2939,136,0,0,0
+dblp10k.csv,p1title,p2id,10000,743,0,0,0
+dblp10k.csv,p1title,p2journal,3491,117,0,0,0
+dblp10k.csv,p1title,p2journalfull,173,2,0,0,0
+dblp10k.csv,p1title,p2key,10000,743,0,0,0
+dblp10k.csv,p1title,p2publisher,7,0,1,0,0
+dblp10k.csv,p1title,p2series,3,0,1,0,0
+dblp10k.csv,p1title,p2title,10000,743,0,0,0
+dblp10k.csv,p1title,p2type,10000,340,0,0,0
+dblp10k.csv,p1title,p2year,10000,679,0,0,0
+dblp10k.csv,p1title,sameentity,10000,132,0,0,0
+dblp10k.csv,p1title,samename,10000,135,0,0,0
+dblp10k.csv,p1type,author1,10000,4,0,0,0
+dblp10k.csv,p1type,author2,10000,4,0,0,0
+dblp10k.csv,p1type,key1,10000,4,0,0,0
+dblp10k.csv,p1type,key2,10000,4,0,0,0
+dblp10k.csv,p1type,p1author,10000,4,0,0,0
+dblp10k.csv,p1type,p1booktitle,6399,2,0,0,0
+dblp10k.csv,p1type,p1booktitlefull,2867,1,0,0,0
+dblp10k.csv,p1type,p1id,10000,4,0,0,0
+dblp10k.csv,p1type,p1journal,3598,1,0,0,0
+dblp10k.csv,p1type,p1journalfull,143,1,0,0,0
+dblp10k.csv,p1type,p1key,10000,4,0,0,0
+dblp10k.csv,p1type,p1publisher,16,2,0,0,0
+dblp10k.csv,p1type,p1series,2,1,0,0,0
+dblp10k.csv,p1type,p1title,10000,4,0,0,0
+dblp10k.csv,p1type,p1year,10000,4,0,0,0
+dblp10k.csv,p1type,p2author,10000,4,0,0,0
+dblp10k.csv,p1type,p2booktitle,6507,4,0,0,0
+dblp10k.csv,p1type,p2booktitlefull,2939,3,0,0,0
+dblp10k.csv,p1type,p2id,10000,4,0,0,0
+dblp10k.csv,p1type,p2journal,3491,3,0,0,0
+dblp10k.csv,p1type,p2journalfull,173,3,0,0,0
+dblp10k.csv,p1type,p2key,10000,4,0,0,0
+dblp10k.csv,p1type,p2publisher,7,2,0,0,0
+dblp10k.csv,p1type,p2series,3,1,0,0,0
+dblp10k.csv,p1type,p2title,10000,4,0,0,0
+dblp10k.csv,p1type,p2type,10000,3,0,0,0
+dblp10k.csv,p1type,p2year,10000,4,0,0,0
+dblp10k.csv,p1type,sameentity,10000,3,0,0,0
+dblp10k.csv,p1type,samename,10000,3,0,0,0
+dblp10k.csv,p1year,author1,10000,43,0,0,0
+dblp10k.csv,p1year,author2,10000,45,0,0,0
+dblp10k.csv,p1year,key1,10000,43,0,0,0
+dblp10k.csv,p1year,key2,10000,46,0,0,0
+dblp10k.csv,p1year,p1author,10000,43,0,0,0
+dblp10k.csv,p1year,p1booktitle,6399,37,0,0,0
+dblp10k.csv,p1year,p1booktitlefull,2867,31,0,0,0
+dblp10k.csv,p1year,p1id,10000,43,0,0,0
+dblp10k.csv,p1year,p1journal,3598,41,0,0,0
+dblp10k.csv,p1year,p1journalfull,143,14,0,0,0
+dblp10k.csv,p1year,p1key,10000,43,0,0,0
+dblp10k.csv,p1year,p1publisher,16,0,1,0,0
+dblp10k.csv,p1year,p1series,2,0,1,0,0
+dblp10k.csv,p1year,p1title,10000,43,0,0,0
+dblp10k.csv,p1year,p1type,10000,42,0,0,0
+dblp10k.csv,p1year,p2author,10000,46,0,0,0
+dblp10k.csv,p1year,p2booktitle,6507,40,0,0,0
+dblp10k.csv,p1year,p2booktitlefull,2939,36,0,0,0
+dblp10k.csv,p1year,p2id,10000,46,0,0,0
+dblp10k.csv,p1year,p2journal,3491,40,0,0,0
+dblp10k.csv,p1year,p2journalfull,173,17,0,0,0
+dblp10k.csv,p1year,p2key,10000,46,0,0,0
+dblp10k.csv,p1year,p2publisher,7,1,0,0,0
+dblp10k.csv,p1year,p2series,3,0,1,0,0
+dblp10k.csv,p1year,p2title,10000,46,0,0,0
+dblp10k.csv,p1year,p2type,10000,45,0,0,0
+dblp10k.csv,p1year,p2year,10000,46,0,0,0
+dblp10k.csv,p1year,sameentity,10000,44,0,0,0
+dblp10k.csv,p1year,samename,10000,44,0,0,0
+dblp10k.csv,p2author,author1,10000,197,0,0,0
+dblp10k.csv,p2author,author2,10000,31,0,0,0
+dblp10k.csv,p2author,key1,10000,1077,0,0,0
+dblp10k.csv,p2author,key2,10000,334,0,0,0
+dblp10k.csv,p2author,p1author,10000,1038,0,0,0
+dblp10k.csv,p2author,p1booktitle,6399,541,0,0,0
+dblp10k.csv,p2author,p1booktitlefull,2867,163,0,0,0
+dblp10k.csv,p2author,p1id,10000,1077,0,0,0
+dblp10k.csv,p2author,p1journal,3598,218,0,0,0
+dblp10k.csv,p2author,p1journalfull,143,0,1,0,0
+dblp10k.csv,p2author,p1key,10000,1077,0,0,0
+dblp10k.csv,p2author,p1publisher,16,1,0,0,0
+dblp10k.csv,p2author,p1series,2,0,1,0,0
+dblp10k.csv,p2author,p1title,10000,1077,0,0,0
+dblp10k.csv,p2author,p1type,10000,529,0,0,0
+dblp10k.csv,p2author,p1year,10000,976,0,0,0
+dblp10k.csv,p2author,p2booktitle,6507,141,0,0,0
+dblp10k.csv,p2author,p2booktitlefull,2939,44,0,0,0
+dblp10k.csv,p2author,p2id,10000,334,0,0,0
+dblp10k.csv,p2author,p2journal,3491,46,0,0,0
+dblp10k.csv,p2author,p2journalfull,173,0,1,0,0
+dblp10k.csv,p2author,p2key,10000,334,0,0,0
+dblp10k.csv,p2author,p2publisher,7,1,0,0,0
+dblp10k.csv,p2author,p2series,3,0,1,0,0
+dblp10k.csv,p2author,p2title,10000,325,0,0,0
+dblp10k.csv,p2author,p2type,10000,133,0,0,0
+dblp10k.csv,p2author,p2year,10000,260,0,0,0
+dblp10k.csv,p2author,sameentity,10000,182,0,0,0
+dblp10k.csv,p2author,samename,10000,179,0,0,0
+dblp10k.csv,p2booktitle,author1,6507,977,0,0,0
+dblp10k.csv,p2booktitle,author2,6507,962,0,0,0
+dblp10k.csv,p2booktitle,key1,6507,1088,0,0,0
+dblp10k.csv,p2booktitle,key2,6507,989,0,0,0
+dblp10k.csv,p2booktitle,p1author,6507,1086,0,0,0
+dblp10k.csv,p2booktitle,p1booktitle,4470,830,0,0,0
+dblp10k.csv,p2booktitle,p1booktitlefull,2015,413,0,0,0
+dblp10k.csv,p2booktitle,p1id,6507,1088,0,0,0
+dblp10k.csv,p2booktitle,p1journal,2034,389,0,0,0
+dblp10k.csv,p2booktitle,p1journalfull,88,4,0,0,0
+dblp10k.csv,p2booktitle,p1key,6507,1088,0,0,0
+dblp10k.csv,p2booktitle,p1publisher,12,0,1,0,0
+dblp10k.csv,p2booktitle,p1series,2,0,1,0,0
+dblp10k.csv,p2booktitle,p1title,6507,1088,0,0,0
+dblp10k.csv,p2booktitle,p1type,6507,736,0,0,0
+dblp10k.csv,p2booktitle,p1year,6507,1059,0,0,0
+dblp10k.csv,p2booktitle,p2author,6507,984,0,0,0
+dblp10k.csv,p2booktitle,p2booktitlefull,2939,0,1,1,0
+dblp10k.csv,p2booktitle,p2id,6507,989,0,0,0
+dblp10k.csv,p2booktitle,p2key,6507,989,0,0,0
+dblp10k.csv,p2booktitle,p2publisher,2,0,1,1,0
+dblp10k.csv,p2booktitle,p2series,2,0,1,0,0
+dblp10k.csv,p2booktitle,p2title,6507,989,0,0,0
+dblp10k.csv,p2booktitle,p2type,6507,0,1,0,0
+dblp10k.csv,p2booktitle,p2year,6507,776,0,0,0
+dblp10k.csv,p2booktitle,sameentity,6507,708,0,0,0
+dblp10k.csv,p2booktitle,samename,6507,721,0,0,0
+dblp10k.csv,p2booktitlefull,author1,2939,409,0,0,0
+dblp10k.csv,p2booktitlefull,author2,2939,404,0,0,0
+dblp10k.csv,p2booktitlefull,key1,2939,431,0,0,0
+dblp10k.csv,p2booktitlefull,key2,2939,410,0,0,0
+dblp10k.csv,p2booktitlefull,p1author,2939,431,0,0,0
+dblp10k.csv,p2booktitlefull,p1booktitle,2002,345,0,0,0
+dblp10k.csv,p2booktitlefull,p1booktitlefull,1027,217,0,0,0
+dblp10k.csv,p2booktitlefull,p1id,2939,431,0,0,0
+dblp10k.csv,p2booktitlefull,p1journal,935,199,0,0,0
+dblp10k.csv,p2booktitlefull,p1journalfull,37,3,0,0,0
+dblp10k.csv,p2booktitlefull,p1key,2939,431,0,0,0
+dblp10k.csv,p2booktitlefull,p1publisher,6,0,1,0,0
+dblp10k.csv,p2booktitlefull,p1title,2939,431,0,0,0
+dblp10k.csv,p2booktitlefull,p1type,2939,322,0,0,0
+dblp10k.csv,p2booktitlefull,p1year,2939,422,0,0,0
+dblp10k.csv,p2booktitlefull,p2author,2939,408,0,0,0
+dblp10k.csv,p2booktitlefull,p2booktitle,2939,3,0,1,1
+dblp10k.csv,p2booktitlefull,p2id,2939,410,0,0,0
+dblp10k.csv,p2booktitlefull,p2key,2939,410,0,0,0
+dblp10k.csv,p2booktitlefull,p2title,2939,410,0,0,0
+dblp10k.csv,p2booktitlefull,p2type,2939,0,1,0,0
+dblp10k.csv,p2booktitlefull,p2year,2939,369,0,0,0
+dblp10k.csv,p2booktitlefull,sameentity,2939,322,0,0,0
+dblp10k.csv,p2booktitlefull,samename,2939,327,0,0,0
+dblp10k.csv,p2id,author1,10000,139,0,0,0
+dblp10k.csv,p2id,author2,10000,23,0,0,0
+dblp10k.csv,p2id,key1,10000,917,0,0,0
+dblp10k.csv,p2id,key2,10000,0,1,1,0
+dblp10k.csv,p2id,p1author,10000,886,0,0,0
+dblp10k.csv,p2id,p1booktitle,6399,457,0,0,0
+dblp10k.csv,p2id,p1booktitlefull,2867,137,0,0,0
+dblp10k.csv,p2id,p1id,10000,917,0,0,0
+dblp10k.csv,p2id,p1journal,3598,160,0,0,0
+dblp10k.csv,p2id,p1journalfull,143,0,1,0,0
+dblp10k.csv,p2id,p1key,10000,917,0,0,0
+dblp10k.csv,p2id,p1publisher,16,0,1,0,0
+dblp10k.csv,p2id,p1series,2,0,1,0,0
+dblp10k.csv,p2id,p1title,10000,917,0,0,0
+dblp10k.csv,p2id,p1type,10000,442,0,0,0
+dblp10k.csv,p2id,p1year,10000,831,0,0,0
+dblp10k.csv,p2id,p2author,10000,0,1,1,0
+dblp10k.csv,p2id,p2booktitle,6507,0,1,1,0
+dblp10k.csv,p2id,p2booktitlefull,2939,0,1,1,0
+dblp10k.csv,p2id,p2journal,3491,0,1,1,0
+dblp10k.csv,p2id,p2journalfull,173,0,1,1,0
+dblp10k.csv,p2id,p2key,10000,0,1,1,0
+dblp10k.csv,p2id,p2publisher,7,0,1,0,0
+dblp10k.csv,p2id,p2series,3,0,1,0,0
+dblp10k.csv,p2id,p2title,10000,0,1,1,0
+dblp10k.csv,p2id,p2type,10000,0,1,1,0
+dblp10k.csv,p2id,p2year,10000,0,1,1,0
+dblp10k.csv,p2id,sameentity,10000,128,0,0,0
+dblp10k.csv,p2id,samename,10000,123,0,0,0
+dblp10k.csv,p2journal,author1,3491,424,0,0,0
+dblp10k.csv,p2journal,author2,3491,420,0,0,0
+dblp10k.csv,p2journal,key1,3491,445,0,0,0
+dblp10k.csv,p2journal,key2,3491,430,0,0,0
+dblp10k.csv,p2journal,p1author,3491,445,0,0,0
+dblp10k.csv,p2journal,p1booktitle,1928,323,0,0,0
+dblp10k.csv,p2journal,p1booktitlefull,852,184,0,0,0
+dblp10k.csv,p2journal,p1id,3491,445,0,0,0
+dblp10k.csv,p2journal,p1journal,1563,256,0,0,0
+dblp10k.csv,p2journal,p1journalfull,55,1,0,0,0
+dblp10k.csv,p2journal,p1key,3491,445,0,0,0
+dblp10k.csv,p2journal,p1publisher,4,0,1,0,0
+dblp10k.csv,p2journal,p1title,3491,445,0,0,0
+dblp10k.csv,p2journal,p1type,3491,350,0,0,0
+dblp10k.csv,p2journal,p1year,3491,440,0,0,0
+dblp10k.csv,p2journal,p2author,3491,427,0,0,0
+dblp10k.csv,p2journal,p2id,3491,430,0,0,0
+dblp10k.csv,p2journal,p2journalfull,173,0,1,1,0
+dblp10k.csv,p2journal,p2key,3491,430,0,0,0
+dblp10k.csv,p2journal,p2publisher,3,0,1,1,0
+dblp10k.csv,p2journal,p2title,3491,430,0,0,0
+dblp10k.csv,p2journal,p2type,3491,0,1,0,0
+dblp10k.csv,p2journal,p2year,3491,414,0,0,0
+dblp10k.csv,p2journal,sameentity,3491,348,0,0,0
+dblp10k.csv,p2journal,samename,3491,341,0,0,0
+dblp10k.csv,p2journalfull,author1,173,24,0,0,0
+dblp10k.csv,p2journalfull,author2,173,24,0,0,0
+dblp10k.csv,p2journalfull,key1,173,30,0,0,0
+dblp10k.csv,p2journalfull,key2,173,25,0,0,0
+dblp10k.csv,p2journalfull,p1author,173,30,0,0,0
+dblp10k.csv,p2journalfull,p1booktitle,110,22,0,0,0
+dblp10k.csv,p2journalfull,p1booktitlefull,49,9,0,0,0
+dblp10k.csv,p2journalfull,p1id,173,30,0,0,0
+dblp10k.csv,p2journalfull,p1journal,63,14,0,0,0
+dblp10k.csv,p2journalfull,p1journalfull,9,0,1,0,0
+dblp10k.csv,p2journalfull,p1key,173,30,0,0,0
+dblp10k.csv,p2journalfull,p1title,173,30,0,0,0
+dblp10k.csv,p2journalfull,p1type,173,20,0,0,0
+dblp10k.csv,p2journalfull,p1year,173,29,0,0,0
+dblp10k.csv,p2journalfull,p2author,173,25,0,0,0
+dblp10k.csv,p2journalfull,p2id,173,25,0,0,0
+dblp10k.csv,p2journalfull,p2journal,173,0,1,1,0
+dblp10k.csv,p2journalfull,p2key,173,25,0,0,0
+dblp10k.csv,p2journalfull,p2title,173,25,0,0,0
+dblp10k.csv,p2journalfull,p2type,173,0,1,0,0
+dblp10k.csv,p2journalfull,p2year,173,24,0,0,0
+dblp10k.csv,p2journalfull,sameentity,173,16,0,0,0
+dblp10k.csv,p2journalfull,samename,173,17,0,0,0
+dblp10k.csv,p2key,author1,10000,139,0,0,0
+dblp10k.csv,p2key,author2,10000,23,0,0,0
+dblp10k.csv,p2key,key1,10000,917,0,0,0
+dblp10k.csv,p2key,key2,10000,0,1,1,0
+dblp10k.csv,p2key,p1author,10000,886,0,0,0
+dblp10k.csv,p2key,p1booktitle,6399,457,0,0,0
+dblp10k.csv,p2key,p1booktitlefull,2867,137,0,0,0
+dblp10k.csv,p2key,p1id,10000,917,0,0,0
+dblp10k.csv,p2key,p1journal,3598,160,0,0,0
+dblp10k.csv,p2key,p1journalfull,143,0,1,0,0
+dblp10k.csv,p2key,p1key,10000,917,0,0,0
+dblp10k.csv,p2key,p1publisher,16,0,1,0,0
+dblp10k.csv,p2key,p1series,2,0,1,0,0
+dblp10k.csv,p2key,p1title,10000,917,0,0,0
+dblp10k.csv,p2key,p1type,10000,442,0,0,0
+dblp10k.csv,p2key,p1year,10000,831,0,0,0
+dblp10k.csv,p2key,p2author,10000,0,1,1,0
+dblp10k.csv,p2key,p2booktitle,6507,0,1,1,0
+dblp10k.csv,p2key,p2booktitlefull,2939,0,1,1,0
+dblp10k.csv,p2key,p2id,10000,0,1,1,0
+dblp10k.csv,p2key,p2journal,3491,0,1,1,0
+dblp10k.csv,p2key,p2journalfull,173,0,1,1,0
+dblp10k.csv,p2key,p2publisher,7,0,1,0,0
+dblp10k.csv,p2key,p2series,3,0,1,0,0
+dblp10k.csv,p2key,p2title,10000,0,1,1,0
+dblp10k.csv,p2key,p2type,10000,0,1,1,0
+dblp10k.csv,p2key,p2year,10000,0,1,1,0
+dblp10k.csv,p2key,sameentity,10000,128,0,0,0
+dblp10k.csv,p2key,samename,10000,123,0,0,0
+dblp10k.csv,p2publisher,author1,7,1,0,0,0
+dblp10k.csv,p2publisher,author2,7,1,0,0,0
+dblp10k.csv,p2publisher,key1,7,2,0,0,0
+dblp10k.csv,p2publisher,key2,7,2,0,0,0
+dblp10k.csv,p2publisher,p1author,7,2,0,0,0
+dblp10k.csv,p2publisher,p1booktitle,3,0,1,0,0
+dblp10k.csv,p2publisher,p1booktitlefull,2,0,1,0,0
+dblp10k.csv,p2publisher,p1id,7,2,0,0,0
+dblp10k.csv,p2publisher,p1journal,4,0,1,0,0
+dblp10k.csv,p2publisher,p1key,7,2,0,0,0
+dblp10k.csv,p2publisher,p1title,7,2,0,0,0
+dblp10k.csv,p2publisher,p1type,7,2,0,0,0
+dblp10k.csv,p2publisher,p1year,7,2,0,0,0
+dblp10k.csv,p2publisher,p2author,7,1,0,0,0
+dblp10k.csv,p2publisher,p2booktitle,2,1,0,0,0
+dblp10k.csv,p2publisher,p2id,7,2,0,0,0
+dblp10k.csv,p2publisher,p2journal,3,0,1,0,0
+dblp10k.csv,p2publisher,p2key,7,2,0,0,0
+dblp10k.csv,p2publisher,p2series,3,1,0,0,0
+dblp10k.csv,p2publisher,p2title,7,2,0,0,0
+dblp10k.csv,p2publisher,p2type,7,0,1,0,0
+dblp10k.csv,p2publisher,p2year,7,1,0,0,0
+dblp10k.csv,p2publisher,sameentity,7,0,1,0,0
+dblp10k.csv,p2publisher,samename,7,1,0,0,0
+dblp10k.csv,p2series,author1,3,0,1,0,0
+dblp10k.csv,p2series,author2,3,0,1,0,0
+dblp10k.csv,p2series,key1,3,0,1,0,0
+dblp10k.csv,p2series,key2,3,0,1,0,0
+dblp10k.csv,p2series,p1author,3,0,1,0,0
+dblp10k.csv,p2series,p1booktitle,2,0,1,0,0
+dblp10k.csv,p2series,p1booktitlefull,1,0,1,0,0
+dblp10k.csv,p2series,p1id,3,0,1,0,0
+dblp10k.csv,p2series,p1journal,1,0,1,0,0
+dblp10k.csv,p2series,p1key,3,0,1,0,0
+dblp10k.csv,p2series,p1title,3,0,1,0,0
+dblp10k.csv,p2series,p1type,3,0,1,0,0
+dblp10k.csv,p2series,p1year,3,0,1,0,0
+dblp10k.csv,p2series,p2author,3,0,1,0,0
+dblp10k.csv,p2series,p2booktitle,2,0,1,0,0
+dblp10k.csv,p2series,p2id,3,0,1,0,0
+dblp10k.csv,p2series,p2key,3,0,1,0,0
+dblp10k.csv,p2series,p2publisher,3,0,1,0,0
+dblp10k.csv,p2series,p2title,3,0,1,0,0
+dblp10k.csv,p2series,p2type,3,0,1,0,0
+dblp10k.csv,p2series,p2year,3,0,1,0,0
+dblp10k.csv,p2series,sameentity,3,0,1,0,0
+dblp10k.csv,p2series,samename,3,0,1,0,0
+dblp10k.csv,p2title,author1,10000,147,0,0,0
+dblp10k.csv,p2title,author2,10000,29,0,0,0
+dblp10k.csv,p2title,key1,10000,926,0,0,0
+dblp10k.csv,p2title,key2,10000,17,0,0,0
+dblp10k.csv,p2title,p1author,10000,895,0,0,0
+dblp10k.csv,p2title,p1booktitle,6399,460,0,0,0
+dblp10k.csv,p2title,p1booktitlefull,2867,137,0,0,0
+dblp10k.csv,p2title,p1id,10000,926,0,0,0
+dblp10k.csv,p2title,p1journal,3598,164,0,0,0
+dblp10k.csv,p2title,p1journalfull,143,0,1,0,0
+dblp10k.csv,p2title,p1key,10000,926,0,0,0
+dblp10k.csv,p2title,p1publisher,16,0,1,0,0
+dblp10k.csv,p2title,p1series,2,0,1,0,0
+dblp10k.csv,p2title,p1title,10000,926,0,0,0
+dblp10k.csv,p2title,p1type,10000,448,0,0,0
+dblp10k.csv,p2title,p1year,10000,837,0,0,0
+dblp10k.csv,p2title,p2author,10000,7,0,0,0
+dblp10k.csv,p2title,p2booktitle,6507,3,0,0,0
+dblp10k.csv,p2title,p2booktitlefull,2939,0,1,0,0
+dblp10k.csv,p2title,p2id,10000,17,0,0,0
+dblp10k.csv,p2title,p2journal,3491,5,0,0,0
+dblp10k.csv,p2title,p2journalfull,173,0,1,0,0
+dblp10k.csv,p2title,p2key,10000,17,0,0,0
+dblp10k.csv,p2title,p2publisher,7,0,1,1,0
+dblp10k.csv,p2title,p2series,3,0,1,0,0
+dblp10k.csv,p2title,p2type,10000,5,0,0,0
+dblp10k.csv,p2title,p2year,10000,10,0,0,0
+dblp10k.csv,p2title,sameentity,10000,133,0,0,0
+dblp10k.csv,p2title,samename,10000,128,0,0,0
+dblp10k.csv,p2type,author1,10000,4,0,0,0
+dblp10k.csv,p2type,author2,10000,4,0,0,0
+dblp10k.csv,p2type,key1,10000,4,0,0,0
+dblp10k.csv,p2type,key2,10000,4,0,0,0
+dblp10k.csv,p2type,p1author,10000,4,0,0,0
+dblp10k.csv,p2type,p1booktitle,6399,4,0,0,0
+dblp10k.csv,p2type,p1booktitlefull,2867,3,0,0,0
+dblp10k.csv,p2type,p1id,10000,4,0,0,0
+dblp10k.csv,p2type,p1journal,3598,4,0,0,0
+dblp10k.csv,p2type,p1journalfull,143,3,0,0,0
+dblp10k.csv,p2type,p1key,10000,4,0,0,0
+dblp10k.csv,p2type,p1publisher,16,2,0,0,0
+dblp10k.csv,p2type,p1series,2,1,0,0,0
+dblp10k.csv,p2type,p1title,10000,4,0,0,0
+dblp10k.csv,p2type,p1type,10000,4,0,0,0
+dblp10k.csv,p2type,p1year,10000,4,0,0,0
+dblp10k.csv,p2type,p2author,10000,4,0,0,0
+dblp10k.csv,p2type,p2booktitle,6507,3,0,0,0
+dblp10k.csv,p2type,p2booktitlefull,2939,1,0,0,0
+dblp10k.csv,p2type,p2id,10000,4,0,0,0
+dblp10k.csv,p2type,p2journal,3491,1,0,0,0
+dblp10k.csv,p2type,p2journalfull,173,1,0,0,0
+dblp10k.csv,p2type,p2key,10000,4,0,0,0
+dblp10k.csv,p2type,p2publisher,7,2,0,0,0
+dblp10k.csv,p2type,p2series,3,1,0,0,0
+dblp10k.csv,p2type,p2title,10000,4,0,0,0
+dblp10k.csv,p2type,p2year,10000,4,0,0,0
+dblp10k.csv,p2type,sameentity,10000,3,0,0,0
+dblp10k.csv,p2type,samename,10000,4,0,0,0
+dblp10k.csv,p2year,author1,10000,45,0,0,0
+dblp10k.csv,p2year,author2,10000,45,0,0,0
+dblp10k.csv,p2year,key1,10000,45,0,0,0
+dblp10k.csv,p2year,key2,10000,45,0,0,0
+dblp10k.csv,p2year,p1author,10000,45,0,0,0
+dblp10k.csv,p2year,p1booktitle,6399,41,0,0,0
+dblp10k.csv,p2year,p1booktitlefull,2867,37,0,0,0
+dblp10k.csv,p2year,p1id,10000,45,0,0,0
+dblp10k.csv,p2year,p1journal,3598,44,0,0,0
+dblp10k.csv,p2year,p1journalfull,143,15,0,0,0
+dblp10k.csv,p2year,p1key,10000,45,0,0,0
+dblp10k.csv,p2year,p1publisher,16,1,0,0,0
+dblp10k.csv,p2year,p1series,2,0,1,0,0
+dblp10k.csv,p2year,p1title,10000,45,0,0,0
+dblp10k.csv,p2year,p1type,10000,44,0,0,0
+dblp10k.csv,p2year,p1year,10000,45,0,0,0
+dblp10k.csv,p2year,p2author,10000,45,0,0,0
+dblp10k.csv,p2year,p2booktitle,6507,38,0,0,0
+dblp10k.csv,p2year,p2booktitlefull,2939,31,0,0,0
+dblp10k.csv,p2year,p2id,10000,45,0,0,0
+dblp10k.csv,p2year,p2journal,3491,44,0,0,0
+dblp10k.csv,p2year,p2journalfull,173,17,0,0,0
+dblp10k.csv,p2year,p2key,10000,45,0,0,0
+dblp10k.csv,p2year,p2publisher,7,1,0,0,0
+dblp10k.csv,p2year,p2series,3,0,1,0,0
+dblp10k.csv,p2year,p2title,10000,45,0,0,0
+dblp10k.csv,p2year,p2type,10000,38,0,0,0
+dblp10k.csv,p2year,sameentity,10000,44,0,0,0
+dblp10k.csv,p2year,samename,10000,44,0,0,0
+dblp10k.csv,sameentity,author1,10000,2,0,0,0
+dblp10k.csv,sameentity,author2,10000,2,0,0,0
+dblp10k.csv,sameentity,key1,10000,2,0,0,0
+dblp10k.csv,sameentity,key2,10000,2,0,0,0
+dblp10k.csv,sameentity,p1author,10000,2,0,0,0
+dblp10k.csv,sameentity,p1booktitle,6399,2,0,0,0
+dblp10k.csv,sameentity,p1booktitlefull,2867,2,0,0,0
+dblp10k.csv,sameentity,p1id,10000,2,0,0,0
+dblp10k.csv,sameentity,p1journal,3598,2,0,0,0
+dblp10k.csv,sameentity,p1journalfull,143,2,0,0,0
+dblp10k.csv,sameentity,p1key,10000,2,0,0,0
+dblp10k.csv,sameentity,p1publisher,16,2,0,0,0
+dblp10k.csv,sameentity,p1series,2,1,0,0,0
+dblp10k.csv,sameentity,p1title,10000,2,0,0,0
+dblp10k.csv,sameentity,p1type,10000,2,0,0,0
+dblp10k.csv,sameentity,p1year,10000,2,0,0,0
+dblp10k.csv,sameentity,p2author,10000,2,0,0,0
+dblp10k.csv,sameentity,p2booktitle,6507,2,0,0,0
+dblp10k.csv,sameentity,p2booktitlefull,2939,2,0,0,0
+dblp10k.csv,sameentity,p2id,10000,2,0,0,0
+dblp10k.csv,sameentity,p2journal,3491,2,0,0,0
+dblp10k.csv,sameentity,p2journalfull,173,2,0,0,0
+dblp10k.csv,sameentity,p2key,10000,2,0,0,0
+dblp10k.csv,sameentity,p2publisher,7,2,0,0,0
+dblp10k.csv,sameentity,p2series,3,1,0,0,0
+dblp10k.csv,sameentity,p2title,10000,2,0,0,0
+dblp10k.csv,sameentity,p2type,10000,2,0,0,0
+dblp10k.csv,sameentity,p2year,10000,2,0,0,0
+dblp10k.csv,sameentity,samename,10000,2,0,0,0
+dblp10k.csv,samename,author1,10000,2,0,0,0
+dblp10k.csv,samename,author2,10000,2,0,0,0
+dblp10k.csv,samename,key1,10000,2,0,0,0
+dblp10k.csv,samename,key2,10000,2,0,0,0
+dblp10k.csv,samename,p1author,10000,2,0,0,0
+dblp10k.csv,samename,p1booktitle,6399,2,0,0,0
+dblp10k.csv,samename,p1booktitlefull,2867,2,0,0,0
+dblp10k.csv,samename,p1id,10000,2,0,0,0
+dblp10k.csv,samename,p1journal,3598,2,0,0,0
+dblp10k.csv,samename,p1journalfull,143,2,0,0,0
+dblp10k.csv,samename,p1key,10000,2,0,0,0
+dblp10k.csv,samename,p1publisher,16,2,0,0,0
+dblp10k.csv,samename,p1series,2,1,0,0,0
+dblp10k.csv,samename,p1title,10000,2,0,0,0
+dblp10k.csv,samename,p1type,10000,2,0,0,0
+dblp10k.csv,samename,p1year,10000,2,0,0,0
+dblp10k.csv,samename,p2author,10000,2,0,0,0
+dblp10k.csv,samename,p2booktitle,6507,2,0,0,0
+dblp10k.csv,samename,p2booktitlefull,2939,2,0,0,0
+dblp10k.csv,samename,p2id,10000,2,0,0,0
+dblp10k.csv,samename,p2journal,3491,2,0,0,0
+dblp10k.csv,samename,p2journalfull,173,2,0,0,0
+dblp10k.csv,samename,p2key,10000,2,0,0,0
+dblp10k.csv,samename,p2publisher,7,2,0,0,0
+dblp10k.csv,samename,p2series,3,1,0,0,0
+dblp10k.csv,samename,p2title,10000,2,0,0,0
+dblp10k.csv,samename,p2type,10000,2,0,0,0
+dblp10k.csv,samename,p2year,10000,2,0,0,0
+dblp10k.csv,samename,sameentity,10000,2,0,0,0
