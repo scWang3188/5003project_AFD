@@ -1,0 +1,48 @@
+table,column,raw_column,description,storage_type,missing_count,distinct_nonmissing_count
+claims.csv,Claim Number,Claim Number,TSA claim identifier,text,0,97230
+claims.csv,Date Received,Date Received,Date the claim was received,text,258,1266
+claims.csv,Incident Date,Incident Date,Date of the reported incident,text,2081,1867
+claims.csv,AirportCode,Airport Code,Reported airport code,text,8024,387
+claims.csv,AirportName,Airport Name,Reported airport name,text,8024,387
+claims.csv,Airline Name,Airline Name,Reported airline name,text,30735,155
+claims.csv,Claim Type,Claim Type,Reported category of the claim,text,7638,6
+claims.csv,Claim Site,Claim Site,Reported location category of the incident,text,543,4
+claims.csv,Item,Item,Property described in the claim,text,1673,1219
+claims.csv,Claim Amount,Claim Amount,Amount requested as recorded in the source,text,3286,23477
+claims.csv,Status,Status,Recorded status of the claim,text,0,9
+claims.csv,Close Amount,Close Amount,Amount recorded at claim closure,text,7858,14493
+claims.csv,Disposition,Disposition,Recorded resolution of the claim,text,10134,3
+dblp10k.csv,sameentity,sameentity,Source indicator for whether the two entities match,text,0,2
+dblp10k.csv,samename,samename,Source indicator for whether the two names match,text,0,2
+dblp10k.csv,author1,author1,Author name on side 1 of the record pair,text,0,5525
+dblp10k.csv,author2,author2,Author name on side 2 of the record pair,text,0,5543
+dblp10k.csv,key1,key1,Record key on side 1 of the record pair,text,0,8918
+dblp10k.csv,key2,key2,Record key on side 2 of the record pair,text,0,8707
+dblp10k.csv,p1type,p1type,Publication type on side 1 of the record pair,text,0,5
+dblp10k.csv,p1author,p1author,Publication author field on side 1 of the record pair,text,0,8528
+dblp10k.csv,p1editor,p1editor,Publication editor field on side 1 of the record pair,text,10000,0
+dblp10k.csv,p1title,p1title,Publication title on side 1 of the record pair,text,0,8897
+dblp10k.csv,p1booktitle,p1booktitle,Abbreviated venue title on side 1 of the record pair,text,3601,1919
+dblp10k.csv,p1booktitlefull,p1booktitlefull,Full venue title on side 1 of the record pair,text,7133,627
+dblp10k.csv,p1year,p1year,Publication year on side 1 of the record pair,text,0,51
+dblp10k.csv,p1address,p1address,Publication address field on side 1 of the record pair,text,10000,0
+dblp10k.csv,p1journal,p1journal,Abbreviated journal title on side 1 of the record pair,text,6402,626
+dblp10k.csv,p1journalfull,p1journalfull,Full journal title on side 1 of the record pair,text,9857,66
+dblp10k.csv,p1publisher,p1publisher,Publication publisher on side 1 of the record pair,text,9984,5
+dblp10k.csv,p1series,p1series,Publication series on side 1 of the record pair,text,9998,2
+dblp10k.csv,p1id,p1id,Publication record identifier on side 1 of the record pair,text,0,8918
+dblp10k.csv,p1key,p1key,Publication record key on side 1 of the record pair,text,0,8918
+dblp10k.csv,p2type,p2type,Publication type on side 2 of the record pair,text,0,4
+dblp10k.csv,p2author,p2author,Publication author field on side 2 of the record pair,text,0,8292
+dblp10k.csv,p2editor,p2editor,Publication editor field on side 2 of the record pair,text,10000,0
+dblp10k.csv,p2title,p2title,Publication title on side 2 of the record pair,text,0,8686
+dblp10k.csv,p2booktitle,p2booktitle,Abbreviated venue title on side 2 of the record pair,text,3493,1900
+dblp10k.csv,p2booktitlefull,p2booktitlefull,Full venue title on side 2 of the record pair,text,7061,606
+dblp10k.csv,p2year,p2year,Publication year on side 2 of the record pair,text,0,52
+dblp10k.csv,p2address,p2address,Publication address field on side 2 of the record pair,text,10000,0
+dblp10k.csv,p2journal,p2journal,Abbreviated journal title on side 2 of the record pair,text,6509,614
+dblp10k.csv,p2journalfull,p2journalfull,Full journal title on side 2 of the record pair,text,9827,64
+dblp10k.csv,p2publisher,p2publisher,Publication publisher on side 2 of the record pair,text,9993,5
+dblp10k.csv,p2series,p2series,Publication series on side 2 of the record pair,text,9997,3
+dblp10k.csv,p2id,p2id,Publication record identifier on side 2 of the record pair,text,0,8707
+dblp10k.csv,p2key,p2key,Publication record key on side 2 of the record pair,text,0,8707
