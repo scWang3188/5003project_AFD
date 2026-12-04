@@ -27,8 +27,8 @@ B_VIOLATION_Measure/
 | Notebook | What it does | Upload | Download |
 | --- | --- | --- | --- |
 | `B_SyntheticData_VIOLATION.ipynb` | Task 1: generates 15,000 tables with seed 42 | nothing | `synthetic_data.zip`: the tables, `metadata.csv` and `README.txt` |
-| `B_VIOLATION_Sensitivity_RWD.ipynb` | Tasks 2 to 4: measures, sensitivity analysis, RWD scores and PR-AUC | `synthetic_data.zip` | `part_b_results.zip`: 4 CSV files and 3 figures |
-| `B_Report_Checks.ipynb` | Compares our synthetic data with the authors' released benchmark, and explains the g2 tie on relation R2 | the two notebooks above | `part_b_checks.zip`: 9 CSV files and 1 figure |
+| `B_VIOLATION_Sensitivity_RWD.ipynb` | Tasks 2 to 4: measures, sensitivity analysis, RWD scores and PR-AUC | `synthetic_data.zip` | `part_b_results.zip`: 4 CSV files and 3 figures, each as PNG and SVG |
+| `B_Report_Checks.ipynb` | Compares our synthetic data with the authors' released benchmark, and explains the g2 tie on relation R2 | the two notebooks above | `part_b_checks.zip`: 9 CSV files and 1 figure, as PNG and SVG |
 
 `B_Report_Checks.ipynb` does not copy the generator, the measures or the sensitivity analysis. It reads the other two notebooks and runs their code cells, so it checks exactly the code that they run.
 
@@ -42,7 +42,7 @@ B_VIOLATION_Measure/
 
 In Colab, open a notebook and choose **Runtime → Run all**. When the upload button appears, click **Choose Files** and select the files listed below. Run the notebooks in this order:
 
-1. `B_SyntheticData_VIOLATION.ipynb`: no upload. It downloads `synthetic_data.zip` (about 261 MiB) at the end. It takes about 2 minutes on our machine. The overview figure `fig_synthetic_overview.png` is not downloaded automatically; take it from Colab's file panel if you need it.
+1. `B_SyntheticData_VIOLATION.ipynb`: no upload. It downloads `synthetic_data.zip` (about 261 MiB) at the end. It takes about 2 minutes on our machine. The overview figure (`fig_synthetic_overview.png` and `.svg`) is not downloaded automatically; take it from Colab's file panel if you need it.
 2. `B_VIOLATION_Sensitivity_RWD.ipynb`: upload `synthetic_data.zip`. It fetches the 10 RWD relations, `ground_truth.csv` and the authors' `measures.py`, and downloads `part_b_results.zip` at the end. It takes about 1 minute on our machine, plus the upload.
 3. `B_Report_Checks.ipynb` (optional): upload `B_SyntheticData_VIOLATION.ipynb` and `B_VIOLATION_Sensitivity_RWD.ipynb`. It regenerates the synthetic data with seeds 42 and 43, fetches the authors' released benchmark and downloads `part_b_checks.zip` at the end. It takes about 3.5 minutes on our machine, including a download of about 300 MB.
 
@@ -61,7 +61,7 @@ The synthetic tables are not stored in this repository: the 15,000 tables take a
 
 ## Results
 
-`result/` holds the five exported figures:
+`result/` holds the five exported figures, each as PNG and as SVG with the same name:
 
 | Figure | Notebook | Content |
 | --- | --- | --- |
